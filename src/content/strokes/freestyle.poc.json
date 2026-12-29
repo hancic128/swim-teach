@@ -1,0 +1,301 @@
+{
+  "id": "freestyle-arm",
+  "name": "自由泳 · 划手",
+  "subtitle": "站立水中演示（单侧划水循环）",
+  "duration": 4.0,
+  "loop": true,
+  "keyframes": [
+    {
+      "t": 0.0,
+      "label": "前伸 · 入水",
+      "pose": {
+        "hips": {
+          "turn": -6
+        },
+        "chest": {
+          "turn": -10
+        },
+        "head": {
+          "turn": 6
+        },
+        "upperArmL": {
+          "abduct": 0,
+          "flex": 90,
+          "twist": 80
+        },
+        "lowerArmL": {
+          "bend": 5
+        },
+        "upperArmR": {
+          "abduct": 0,
+          "flex": 90,
+          "twist": 80
+        },
+        "lowerArmR": {
+          "bend": 5
+        }
+      }
+    },
+    {
+      "t": 1.3,
+      "label": "抓水",
+      "pose": {
+        "hips": {
+          "turn": -14
+        },
+        "chest": {
+          "turn": -20
+        },
+        "head": {
+          "turn": 12
+        },
+        "upperArmL": {
+          "abduct": 0,
+          "flex": 45,
+          "twist": 80
+        },
+        "lowerArmL": {
+          "bend": 95
+        },
+        "upperArmR": {
+          "abduct": 0,
+          "flex": 90,
+          "twist": 80
+        },
+        "lowerArmR": {
+          "bend": 5
+        }
+      }
+    },
+    {
+      "t": 2.6,
+      "label": "推水",
+      "pose": {
+        "hips": {
+          "turn": -4
+        },
+        "chest": {
+          "turn": -2
+        },
+        "head": {
+          "turn": 4
+        },
+        "upperArmL": {
+          "abduct": 0,
+          "flex": -10,
+          "twist": 80
+        },
+        "lowerArmL": {
+          "bend": 25
+        },
+        "upperArmR": {
+          "abduct": 0,
+          "flex": 90,
+          "twist": 80
+        },
+        "lowerArmR": {
+          "bend": 5
+        }
+      }
+    },
+    {
+      "t": 3.3,
+      "label": "出水 · 前伸",
+      "pose": {
+        "hips": {
+          "turn": 4
+        },
+        "chest": {
+          "turn": 8
+        },
+        "head": {
+          "turn": 6
+        },
+        "upperArmL": {
+          "abduct": 30,
+          "flex": 40,
+          "twist": 80
+        },
+        "lowerArmL": {
+          "bend": 80
+        },
+        "upperArmR": {
+          "abduct": 0,
+          "flex": 90,
+          "twist": 80
+        },
+        "lowerArmR": {
+          "bend": 5
+        }
+      }
+    },
+    {
+      "t": 4.0,
+      "label": "前伸 · 入水",
+      "pose": {
+        "hips": {
+          "turn": -6
+        },
+        "chest": {
+          "turn": -10
+        },
+        "head": {
+          "turn": 6
+        },
+        "upperArmL": {
+          "abduct": 0,
+          "flex": 90,
+          "twist": 80
+        },
+        "lowerArmL": {
+          "bend": 5
+        },
+        "upperArmR": {
+          "abduct": 0,
+          "flex": 90,
+          "twist": 80
+        },
+        "lowerArmR": {
+          "bend": 5
+        }
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "reach",
+      "name": "前伸 · 入水",
+      "start": 0.0,
+      "end": 1.0,
+      "focus": [
+        "upperArmL",
+        "handL"
+      ],
+      "tip": "手臂伸直向前送，手掌立起对准前方，入水点在头的正前方偏前一点。"
+    },
+    {
+      "id": "catch",
+      "name": "抓水",
+      "start": 1.0,
+      "end": 2.1,
+      "focus": [
+        "upperArmL",
+        "lowerArmL"
+      ],
+      "tip": "肘部保持弯曲，小臂转向内侧向下扣水——这一下决定了你能不能抓到水。"
+    },
+    {
+      "id": "pull",
+      "name": "推水",
+      "start": 2.1,
+      "end": 3.0,
+      "focus": [
+        "upperArmL",
+        "lowerArmL"
+      ],
+      "tip": "手臂沿着体侧向后推，肘部始终领先于手，走的是一条弧线而不是直线。"
+    },
+    {
+      "id": "recover",
+      "name": "出水 · 恢复",
+      "start": 3.0,
+      "end": 4.0,
+      "focus": [
+        "upperArmL",
+        "chest"
+      ],
+      "tip": "手出水后立刻回到体侧，随身体转动被带向正前方，准备下一次入水。"
+    }
+  ],
+  "params": [
+    {
+      "id": "armAmplitude",
+      "label": "划手幅度",
+      "hint": "前摆角度越大，手伸得越远；过大会让身体上翘",
+      "joints": [
+        "upperArmL",
+        "upperArmR"
+      ],
+      "dof": "flex",
+      "min": 0.4,
+      "max": 1.4,
+      "step": 0.05,
+      "default": 1.0
+    },
+    {
+      "id": "elbowBend",
+      "label": "屈肘程度",
+      "hint": "抓水时肘越弯阻力越小，但完全伸直就没有推进力",
+      "joints": [
+        "lowerArmL",
+        "lowerArmR"
+      ],
+      "dof": "bend",
+      "min": 0.3,
+      "max": 1.4,
+      "step": 0.05,
+      "default": 1.0
+    },
+    {
+      "id": "bodyTwist",
+      "label": "身体转动幅度",
+      "hint": "转体带动手臂，是自由泳省力的关键",
+      "joints": [
+        "hips",
+        "chest"
+      ],
+      "dof": "turn",
+      "min": 0,
+      "max": 1.6,
+      "step": 0.05,
+      "default": 1.0
+    }
+  ],
+  "mistakes": [
+    {
+      "id": "straight-arm",
+      "name": "划水时手臂伸直",
+      "desc": "肘关节几乎不弯，小臂没有『扣水』，划水变成用整条手臂抡——力量大但推进少，肩膀还容易累。",
+      "region": [
+        "lowerArmL",
+        "lowerArmR"
+      ],
+      "paramOverrides": {
+        "elbowBend": 0.12
+      }
+    },
+    {
+      "id": "no-roll",
+      "name": "不转体（身体僵直）",
+      "desc": "身体像一块板，只靠手臂划水。自由泳的省力来自转体带动手臂，不转会越游越累。",
+      "region": [
+        "chest",
+        "hips"
+      ],
+      "paramOverrides": {
+        "bodyTwist": 0
+      }
+    },
+    {
+      "id": "short-pull",
+      "name": "推水不完整",
+      "desc": "手还没推到髋部就停住/出水，推进距离变短，后半程几乎没有推进。",
+      "region": [
+        "upperArmL"
+      ],
+      "poseOverrides": [
+        {
+          "label": "推水",
+          "pose": {
+            "upperArmL": {
+              "flex": 45
+            },
+            "lowerArmL": {
+              "bend": 70
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
